@@ -1,0 +1,12 @@
+{
+    "1001": {
+        "name": "Jigyasa",
+        "pin": 1234,
+        "balance": 6000
+    },
+    "1002": {
+        "name": "Aman",
+        "pin": 4321,
+        "balance": 8000
+    }
+}
